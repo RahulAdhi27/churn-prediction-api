@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+env/
+dl_env/
+src/model.pkl
